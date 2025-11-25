@@ -1,0 +1,8 @@
+setup.py
+kali_remote/__init__.py
+kali_remote/client.py
+kali_remote.egg-info/PKG-INFO
+kali_remote.egg-info/SOURCES.txt
+kali_remote.egg-info/dependency_links.txt
+kali_remote.egg-info/requires.txt
+kali_remote.egg-info/top_level.txt
